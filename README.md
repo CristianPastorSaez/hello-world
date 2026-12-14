@@ -1,2 +1,2 @@
 # hello-world
-Soy Cristian Pastor, estudiante y fundador jovén de [TecnoTrack](https://tecnotrack.es)
+Soy Cristian Pastor, estudiante y fundador joven de [TecnoTrack](https://tecnotrack.es)
